@@ -1,0 +1,96 @@
+{
+  "id": "05",
+  "title": "Era of Organizational Development (1848-1863)",
+  "questions": [
+    {
+      "q": "Who warned that 'no church can be organized by man's invention but what it becomes Babylon the moment it is organized'?",
+      "options": ["George Storrs", "James White", "John Byington", "J. N. Andrews"],
+      "answer": 0,
+      "explanation": "George Storrs expressed the early Adventist fear of formal organization."
+    },
+    {
+      "q": "Where did the first Sabbatarian conference meet in the spring of 1848?",
+      "options": ["Rocky Hill, Connecticut", "Battle Creek, Michigan", "Washington, New Hampshire", "Rochester, New York"],
+      "answer": 0,
+      "explanation": "The first Sabbatarian conference met at Rocky Hill, Connecticut, in spring 1848."
+    },
+    {
+      "q": "What was the name of the first paper James White printed in July 1849?",
+      "options": ["The Present Truth", "The Advent Review", "The Midnight Cry", "The Youth's Instructor"],
+      "answer": 0,
+      "explanation": "The Present Truth was first printed in July 1849, 1,000 copies."
+    },
+    {
+      "q": "How did James White carry the first copies of The Present Truth to the post office?",
+      "options": ["In a borrowed carpetbag", "In a wooden cart", "By horseback", "By train"],
+      "answer": 0,
+      "explanation": "White packed the papers into a borrowed carpetbag and trekked eight miles to Middletown, Connecticut."
+    },
+    {
+      "q": "What did The Present Truth and the Advent Review combine to become in November 1850?",
+      "options": ["The Second Advent Review and Sabbath Herald", "The Signs of the Times", "The Adventist World", "The Gospel Herald"],
+      "answer": 0,
+      "explanation": "The combined journal became the Second Advent Review and Sabbath Herald, now the Adventist Review."
+    },
+    {
+      "q": "In what year was the Adventist publishing house established in Battle Creek, Michigan?",
+      "options": ["1849", "1855", "1860", "1863"],
+      "answer": 1,
+      "explanation": "The publishing house was established in Battle Creek in 1855."
+    },
+    {
+      "q": "What was 'Sister Betsy'?",
+      "options": ["The nickname for Systematic Benevolence", "A missionary ship", "A church building", "The first SDA school"],
+      "answer": 0,
+      "explanation": "Systematic Benevolence was nicknamed 'Sister Betsy.'"
+    },
+    {
+      "q": "What was the main purpose of 'Sister Betsy'?",
+      "options": ["To support the ministry financially", "To fund the Civil War", "To build colleges", "To publish the Review"],
+      "answer": 0,
+      "explanation": "Systematic Benevolence was a plan to support underpaid ministers systematically."
+    },
+    {
+      "q": "In what year was the name 'Seventh-day Adventist' adopted?",
+      "options": ["1855", "1860", "1861", "1863"],
+      "answer": 1,
+      "explanation": "The name was adopted at the September-October 1860 conference."
+    },
+    {
+      "q": "When was the Seventh-day Adventist Publishing Association incorporated?",
+      "options": ["May 3, 1861", "May 21, 1863", "July 1849", "November 1850"],
+      "answer": 0,
+      "explanation": "The Publishing Association was incorporated on May 3, 1861, under Michigan law."
+    },
+    {
+      "q": "When did the General Conference of Seventh-day Adventists come into being?",
+      "options": ["May 1863", "October 1860", "May 1861", "July 1849"],
+      "answer": 0,
+      "explanation": "Representatives met at Battle Creek in May 1863 and organized the General Conference."
+    },
+    {
+      "q": "Who was the first president of the General Conference in 1863?",
+      "options": ["James White", "John Byington", "J. N. Andrews", "Uriah Smith"],
+      "answer": 1,
+      "explanation": "John Byington was the first GC president; James White declined the position."
+    },
+    {
+      "q": "Why did James White decline the presidency of the General Conference?",
+      "options": ["He had been the forceful advocate of organization", "He was too old", "He had moved to Europe", "He disagreed with the name"],
+      "answer": 0,
+      "explanation": "James White was the unanimous choice but declined because of his forceful role in urging organization."
+    },
+    {
+      "q": "About how many members and ministers did the newly organized church have in 1863?",
+      "options": ["3,500 members and 30 ministers", "78,000 members and 1,500 ministers", "200 members and 5 ministers", "18 million members and 220,000 workers"],
+      "answer": 0,
+      "explanation": "In 1863 the church had about 3,500 members and 30 ministers."
+    },
+    {
+      "q": "When did James White publicly teach the open door instead of the shut door?",
+      "options": ["February 1852", "October 1844", "May 1863", "July 1849"],
+      "answer": 0,
+      "explanation": "By February 1852 James White had switched to an open-door evangelistic policy."
+    }
+  ]
+}
