@@ -1,0 +1,96 @@
+{
+  "id": "06",
+  "title": "Era of Institutional and Lifestyle Development (1863-1888)",
+  "questions": [
+    {
+      "q": "When did Ellen White receive her first comprehensive health-reform vision?",
+      "options": ["June 5, 1863", "May 21, 1863", "August 16, 1865", "March 19, 1872"],
+      "answer": 0,
+      "explanation": "The vision came on June 5, 1863, fifteen days after the church was organized."
+    },
+    {
+      "q": "What happened to James White on August 16, 1865?",
+      "options": ["He suffered a paralytic stroke", "He became GC president", "He sailed for Europe", "He was disfellowshipped"],
+      "answer": 0,
+      "explanation": "James White, overworked and intemperate, suffered a paralytic stroke on August 16, 1865."
+    },
+    {
+      "q": "What institution was established at Battle Creek in 1866?",
+      "options": ["The Western Health Reform Institute", "Battle Creek College", "The Review and Herald", "The General Conference"],
+      "answer": 0,
+      "explanation": "The Western Health Reform Institute was established in 1866."
+    },
+    {
+      "q": "The Western Health Reform Institute was later renamed what?",
+      "options": ["Battle Creek Sanitarium", "Loma Linda University", "Madison College", "Washington Adventist Hospital"],
+      "answer": 0,
+      "explanation": "It later became Battle Creek Sanitarium, with J. H. Kellogg as chief administrator."
+    },
+    {
+      "q": "In NEWSTART, what does the N stand for?",
+      "options": ["Nutrition", "Nature", "Nursing", "New life"],
+      "answer": 0,
+      "explanation": "NEWSTART begins with Nutrition."
+    },
+    {
+      "q": "What did the United States government provide by 1864 for drafted Adventists?",
+      "options": ["A noncombatant option", "A tax exemption", "A Sabbath exemption", "A military pension"],
+      "answer": 0,
+      "explanation": "By 1864 the government provided a noncombatant option, though each person still had a choice."
+    },
+    {
+      "q": "How many students were in the Battle Creek school when it opened in 1872?",
+      "options": ["12", "50", "100", "245"],
+      "answer": 0,
+      "explanation": "The school opened in 1872 with 12 students and G. H. Bell teaching."
+    },
+    {
+      "q": "When did the Battle Creek school become Battle Creek College?",
+      "options": ["1872", "1874", "1882", "1894"],
+      "answer": 1,
+      "explanation": "It became Battle Creek College in 1874."
+    },
+    {
+      "q": "Which school became the model Adventist school after Ellen White wrote its mandate in 1894?",
+      "options": ["Avondale College", "Madison College", "Healdsburg College", "Battle Creek College"],
+      "answer": 0,
+      "explanation": "Ellen White wrote the mandate for Avondale College in 1894."
+    },
+    {
+      "q": "Who published the 1876 Review articles on Malachi 3:8-11 that promoted biblical tithing?",
+      "options": ["Dudley M. Canright", "J. N. Andrews", "James White", "Uriah Smith"],
+      "answer": 0,
+      "explanation": "Dudley M. Canright's articles presented 'the Bible plan of supporting the ministry.'"
+    },
+    {
+      "q": "In which country did Michael Czechowski establish the first SDA church outside North America?",
+      "options": ["Switzerland", "France", "Italy", "Germany"],
+      "answer": 0,
+      "explanation": "Czechowski moved to Switzerland and established the first SDA church outside North America at Tramelan."
+    },
+    {
+      "q": "Who was the denomination's first official foreign missionary, sent in 1874?",
+      "options": ["J. N. Andrews", "Michael Czechowski", "John Loughborough", "S. N. Haskell"],
+      "answer": 0,
+      "explanation": "J. N. Andrews sailed for Europe in 1874 as the first official foreign missionary."
+    },
+    {
+      "q": "When did Joseph Bates die?",
+      "options": ["March 19, 1872", "August 6, 1881", "July 16, 1915", "June 5, 1863"],
+      "answer": 0,
+      "explanation": "Joseph Bates died on March 19, 1872, at age 79."
+    },
+    {
+      "q": "When did James White die?",
+      "options": ["August 6, 1881", "March 19, 1872", "June 5, 1863", "November 1907"],
+      "answer": 0,
+      "explanation": "James White died on August 6, 1881, at age 60."
+    },
+    {
+      "q": "In which area did Ellen White play a more prominent role?",
+      "options": ["Lifestyle development", "Doctrinal formation", "Civil government", "Biblical languages"],
+      "answer": 0,
+      "explanation": "Her role was less in doctrinal formation and more in lifestyle development."
+    }
+  ]
+}

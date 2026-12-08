@@ -1,0 +1,96 @@
+{
+  "id": "01",
+  "title": "Heritage and the Seventh-day Adventist Church - Overview",
+  "questions": [
+    {
+      "q": "What does the word 'heritage' mean in the class material?",
+      "options": ["A written constitution", "An inheritance or birthright", "A church building", "A missionary journey"],
+      "answer": 1,
+      "explanation": "Heritage is defined as an inheritance or birthright handed down from the past."
+    },
+    {
+      "q": "What is 'church heritage'?",
+      "options": ["Only the rituals of a church", "The history of the church and everything passed down that left a significant imprint on Christianity", "The financial records of a church", "The list of church officers"],
+      "answer": 1,
+      "explanation": "Church heritage is the history of the church together with what has been passed down and its significant impact on Christianity."
+    },
+    {
+      "q": "Seventh-day Adventist heritage especially focuses on what?",
+      "options": ["The prophetic roots and history of the SDA Church", "Only the Sabbath day", "Only Adventist music", "The church's buildings"],
+      "answer": 0,
+      "explanation": "SDA heritage means the history and prophetic roots of the church and the significant imprints it has left."
+    },
+    {
+      "q": "In which year was the name 'Seventh-day Adventist' adopted?",
+      "options": ["1844", "1850", "1860", "1863"],
+      "answer": 2,
+      "explanation": "The name 'Seventh-day Adventist' was adopted in 1860; the church was organized in 1863."
+    },
+    {
+      "q": "When was the General Conference of Seventh-day Adventists formally organized?",
+      "options": ["May 21, 1863", "October 22, 1844", "July 1849", "January 1, 1901"],
+      "answer": 0,
+      "explanation": "The General Conference was organized at Battle Creek, Michigan, on May 21, 1863."
+    },
+    {
+      "q": "Where did the Seventh-day Adventist Church originate?",
+      "options": ["West Africa", "Battle Creek, Michigan, in the East North Central United States", "Switzerland", "South America"],
+      "answer": 1,
+      "explanation": "The class material locates the origin in the East North Central United States, specifically Battle Creek, Michigan."
+    },
+    {
+      "q": "According to Knight's textbook, who was the first president of the General Conference in 1863?",
+      "options": ["James White", "John Byington", "Uriah Smith", "Joseph Bates"],
+      "answer": 1,
+      "explanation": "John Byington was the first GC president in 1863; James White declined the office."
+    },
+    {
+      "q": "In which year did the Seventh-day Adventist message reach Nigeria?",
+      "options": ["1888", "1901", "1914", "1959"],
+      "answer": 2,
+      "explanation": "The message reached Nigeria in 1914."
+    },
+    {
+      "q": "Who was the first Seventh-day Adventist missionary to Nigeria?",
+      "options": ["J. N. Andrews", "D. C. Babcock", "Michael Czechowski", "W. C. White"],
+      "answer": 1,
+      "explanation": "Elder D. C. Babcock was the first SDA missionary to Nigeria."
+    },
+    {
+      "q": "When did the Adventist College of West Africa (ACWA) start?",
+      "options": ["1914", "1945", "1959", "1963"],
+      "answer": 2,
+      "explanation": "ACWA started in 1959."
+    },
+    {
+      "q": "Which Bible text was the key text that led to the Millerite movement?",
+      "options": ["Daniel 8:14", "Genesis 1:1", "John 3:16", "Matthew 28:19-20"],
+      "answer": 0,
+      "explanation": "Daniel 8:14 speaks of the 2300 days and the cleansing of the sanctuary."
+    },
+    {
+      "q": "What event is October 22, 1844 popularly called?",
+      "options": ["The Reformation Day", "The Great Disappointment", "The Day of Pentecost", "The Great Awakening"],
+      "answer": 1,
+      "explanation": "October 22, 1844 is called the Great Disappointment because Christ did not return as expected."
+    },
+    {
+      "q": "Which of these men is a forerunner of Adventism rather than a founder of the SDA Church?",
+      "options": ["Joseph Bates", "James White", "William Miller", "Ellen G. White"],
+      "answer": 2,
+      "explanation": "William Miller led the Millerite movement; the SDA Church was founded later by the Adventist pioneers."
+    },
+    {
+      "q": "What do the two parts of the name 'Seventh-day Adventist' emphasize?",
+      "options": ["Saturday worship and the Second Coming of Christ", "Sunday worship and the millennium", "Baptism and communion", "Tithing and prophecy"],
+      "answer": 0,
+      "explanation": "Seventh-day points to the Sabbath; Adventist points to belief in the soon return of Christ."
+    },
+    {
+      "q": "According to the revision questions, the SDA Church's mission is centred on which Bible text?",
+      "options": ["Matthew 28:19-20", "Daniel 8:14", "Revelation 20:1-3", "Genesis 9:3-4"],
+      "answer": 0,
+      "explanation": "Matthew 28:19-20 is the Great Commission, the mission text given in the revision questions."
+    }
+  ]
+}
